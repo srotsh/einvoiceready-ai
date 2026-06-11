@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>UAE E-Invoicing Readiness Checklist — EInvoiceReadyUAE</title>
+  <style>
+    @page { size: A4; margin: 22mm 18mm; }
+    :root {
+      --cognac-100:#f3e3cf; --cognac-300:#d9a772; --cognac-500:#a36a2a; --cognac-700:#6f461c;
+      --parchment-50:#fdfaf3; --parchment-100:#faf6ec; --parchment-300:#e8dcc1;
+      --ink:#1a1a1a; --ink-muted:#5b5b5b; --ink-subtle:#8a8a8a;
+    }
+    *,*::before,*::after { box-sizing: border-box; }
+    html,body { margin:0; padding:0; }
+    body {
+      font-family: 'Georgia', 'Source Serif Pro', serif;
+      color: var(--ink);
+      background: var(--parchment-100);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 56px 48px;
+      background: white;
+      box-shadow: 0 4px 14px rgba(20,15,8,0.06);
+    }
+    header.brand-bar {
+      border-bottom: 2px solid var(--cognac-300);
+      padding-bottom: 18px;
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--cognac-700);
+    }
+    h1 {
+      font-size: 36px;
+      line-height: 1.12;
+      margin: 8px 0 6px;
+      letter-spacing: -.02em;
+      font-weight: 700;
+    }
+    .subtitle {
+      color: var(--ink-muted);
+      font-size: 16px;
+      font-style: italic;
+    }
+    h2 {
+      font-size: 22px;
+      margin-top: 40px;
+      margin-bottom: 12px;
+      letter-spacing: -.01em;
+      page-break-after: avoid;
+    }
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px; height: 22px;
+      background: var(--cognac-500);
+      margin-right: 12px;
+      vertical-align: -3px;
+      border-radius: 2px;
+    }
+    p { margin: 10px 0; }
+    ul, ol { margin: 10px 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    blockquote {
+      margin: 16px 0;
+      padding: 14px 20px;
+      background: var(--parchment-50);
+      border-left: 4px solid var(--cognac-500);
+      font-family: 'Inter','Helvetica Neue',Arial,sans-serif;
+      font-size: 14px;
+      color: var(--ink);
+      page-break-inside: avoid;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-family: 'Inter','Helvetica Neue',Arial,sans-serif;
+      font-size: 13px;
+      page-break-inside: avoid;
+    }
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--parchment-300);
+      vertical-align: top;
+    }
+    th {
+      background: var(--parchment-50);
+      font-weight: 600;
+      color: var(--cognac-700);
+      font-size: 11px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    strong { color: var(--ink); }
+    footer.cta {
+      margin-top: 56px;
+      padding: 24px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--parchment-50), var(--cognac-100));
+      border: 1px solid var(--cognac-300);
+      page-break-inside: avoid;
+    }
+    footer.cta h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+    }
+    footer.cta p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+    footer.cta a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 20px;
+      background: var(--cognac-500);
+      color: white;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: 'Inter','Helvetica Neue',Arial,sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    footer.legal {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--parchment-300);
+      color: var(--ink-subtle);
+      font-size: 11px;
+      font-family: 'Inter','Helvetica Neue',Arial,sans-serif;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    @media print {
+      body { background: white; }
+      .page { box-shadow: none; padding: 0; }
+      footer.cta { background: var(--parchment-50); }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="brand-bar">
+      <div class="eyebrow">EInvoiceReadyUAE · Lead-Magnet</div>
+      <h1>UAE E-Invoicing Readiness Checklist</h1>
+      <p class="subtitle">Deadlines, the 12 most common PINT-AE errors, and your field-mapping starter</p>
+    </header>
+
+    <main>
+      <h2>The timeline</h2>
+<table>
+  <tr><th>Date</th><th>Milestone</th><th>What it means for you</th></tr>
+  <tr><td>1 July 2026</td><td>Pilot phase opens</td><td>Early adopters test the 5-corner Peppol flow</td></tr>
+  <tr><td>30 October 2026</td><td>ASP appointment deadline (wave 1)</td><td>Taxpayers &gt; AED 50m revenue must have an Accredited Service Provider under contract</td></tr>
+  <tr><td>1 January 2027</td><td>Wave 1 go-live</td><td>Large taxpayers issue and receive e-invoices via Peppol; PDFs no longer count</td></tr>
+  <tr><td>1 July 2027</td><td>Wave 2 go-live</td><td>All remaining businesses follow</td></tr>
+</table>
+<p><strong>Penalties:</strong> up to AED 5,000 per month for non-compliance — and rejected
+invoices mean delayed payment from day one.</p>
+
+<h2>The 12 most common PINT-AE data errors</h2>
+<ol>
+  <li>Missing or malformed TRN (15-digit format) for buyer or seller</li>
+  <li>Wrong VAT category code (standard vs. zero-rated vs. exempt vs. out-of-scope)</li>
+  <li>Reverse-charge transactions not flagged correctly</li>
+  <li>Line-level VAT amounts that do not sum to the document total</li>
+  <li>Rounding differences beyond the allowed tolerance</li>
+  <li>Free-text payment terms where structured codes are required</li>
+  <li>Missing buyer electronic address (Peppol participant ID)</li>
+  <li>Currency code missing on foreign-currency invoices, or missing AED tax totals</li>
+  <li>Credit notes without reference to the original invoice</li>
+  <li>Missing or invalid unit-of-measure codes</li>
+  <li>Incomplete seller address data (emirate, country code)</li>
+  <li>Date formats that do not match the specification</li>
+</ol>
+
+<h2>ERP field-mapping starter</h2>
+<table>
+  <tr><th>PINT-AE element</th><th>Typical ERP source</th><th>Watch out for</th></tr>
+  <tr><td>Seller/Buyer TRN</td><td>Tax registration master data</td><td>Stored in free-text fields, missing for old customers</td></tr>
+  <tr><td>VAT category code</td><td>Tax code table</td><td>Internal codes need mapping to UNCL5305 values</td></tr>
+  <tr><td>Item classification</td><td>Product master</td><td>Often missing entirely — plan a cleanup sprint</td></tr>
+  <tr><td>Payment means</td><td>Payment terms text</td><td>Needs structured code, not "30 days net"</td></tr>
+  <tr><td>Buyer Peppol ID</td><td>— usually nowhere —</td><td>New master-data field required for every customer</td></tr>
+</table>
+
+<h2>Your 5-step readiness plan</h2>
+<ol>
+  <li>Export 20 representative invoices from your ERP (incl. credit notes, FX, reverse charge)</li>
+  <li>Validate them against PINT-AE and collect every violation</li>
+  <li>Fix master data first (TRNs, tax codes, units) — it solves 80 % of errors</li>
+  <li>Shortlist ASPs only after you know your gap list — it changes the questions you ask</li>
+  <li>Re-validate monthly until go-live; new customers and products reintroduce errors</li>
+</ol>
+    </main>
+
+    <footer class="cta">
+      <h3>Aus Vorlage wird Workflow.</h3>
+      <p>Diese Checkliste zeigt das Wie. EInvoiceReadyUAE liefert die Pipeline — Audio rein, fertige Doku raus, in Minuten.</p>
+      <a href="https://einvoice-ready.ae/signup">Kostenlos starten →</a>
+    </footer>
+
+    <footer class="legal">
+      <span>© EInvoiceReadyUAE</span>
+      <span><a href="https://einvoice-ready.ae/datenschutz" style="color:inherit;">Datenschutz</a> · <a href="https://einvoice-ready.ae/impressum" style="color:inherit;">Impressum</a></span>
+    </footer>
+  </div>
+</body>
+</html>

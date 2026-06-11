@@ -1,0 +1,3 @@
+-- Place your product-specific Supabase migrations here.
+-- The shared accounts/users/product_subscriptions schema is provided
+-- by the engine and applied separately (see shared-core/docs/CORE-SCHEMA.md).

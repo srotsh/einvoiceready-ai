@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm build",
+  "regions": [
+    "fra1"
+  ],
+  "functions": {
+    "src/app/(dashboard)/**/pdf/route.tsx": {
+      "maxDuration": 60,
+      "memory": 1024
+    }
+  },
+  "headers": [
+    {
+      "source": "/api/stripe/webhook",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/lead-drip",
+      "schedule": "0 9 * * *"
+    },
+    {
+      "path": "/api/cron/user-drip",
+      "schedule": "0 8 * * *"
+    }
+  ]
+}
